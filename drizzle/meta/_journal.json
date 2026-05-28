@@ -1,0 +1,384 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1772954570813,
+      "tag": "0000_initial_baseline",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1773129600000,
+      "tag": "0001_dealer_organization_stage1",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1773216000000,
+      "tag": "0002_dealer_inventory_scope",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1773292800000,
+      "tag": "0003_dealer_procurement_stage2",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1773379200000,
+      "tag": "0004_dealer_procurement_itinerary_config",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1773465600000,
+      "tag": "0005_dealer_procurement_applications_stage4",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1773552000000,
+      "tag": "0006_fix_dealer_inventory_ownership",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1773638400000,
+      "tag": "0007_dealer_procurement_review_stage5",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1773724800000,
+      "tag": "0008_dealer_inventory_transfer_stage6",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1773811200000,
+      "tag": "0009_dealer_booking_stage7",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1773897600000,
+      "tag": "0010_dealer_procurement_channel_allocation",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1773984000000,
+      "tag": "0011_booking_workflow_status",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1774070400000,
+      "tag": "0012_customer_payment_attachments",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1774156800000,
+      "tag": "0013_clear_non_user_module_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1774243200000,
+      "tag": "0014_cabin_person_count_and_booking_fee_quantity",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1774329600000,
+      "tag": "0015_search_indexes_for_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1774416000000,
+      "tag": "0016_cruise_remittance_attachments",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1774502400000,
+      "tag": "0017_workspace_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1774588800000,
+      "tag": "0018_workspace_cabin_price",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1774675200000,
+      "tag": "0019_workspace_master_data_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1774761600000,
+      "tag": "0020_secondary_workspace_snapshot_seed",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1774848000000,
+      "tag": "0021_workspace_inventory_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1774934400000,
+      "tag": "0022_workspace_procurement_flow",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1775020800000,
+      "tag": "0023_workspace_booking_flow",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1775107200000,
+      "tag": "0024_workspace_sync_event_booking_refs",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1775193600000,
+      "tag": "0025_workspace_customer_payment",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1775280000000,
+      "tag": "0026_workspace_cruise_remittance",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1775366400000,
+      "tag": "0027_workspace_customer_payment_link_legacy_order_fallback",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1775452800000,
+      "tag": "0028_remove_inventory_channel_and_clear_test_data",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1775539200000,
+      "tag": "0029_primary_real_inventory_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1775625600000,
+      "tag": "0030_secondary_offer_plan_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1775712000000,
+      "tag": "0031_quota_request_multicabin_stage3",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1775798400000,
+      "tag": "0032_quota_balance_stage4",
+      "breakpoints": true
+    },
+    {
+      "idx": 33,
+      "version": "7",
+      "when": 1775884800000,
+      "tag": "0033_quota_booking_consumption_stage5",
+      "breakpoints": true
+    },
+    {
+      "idx": 34,
+      "version": "7",
+      "when": 1775971200000,
+      "tag": "0034_random_cabin_and_manual_cost_stage7",
+      "breakpoints": true
+    },
+    {
+      "idx": 35,
+      "version": "7",
+      "when": 1776057600000,
+      "tag": "0035_secondary_payment_finance",
+      "breakpoints": true
+    },
+    {
+      "idx": 36,
+      "version": "7",
+      "when": 1776144000000,
+      "tag": "0036_itinerary_description_attachments",
+      "breakpoints": true
+    },
+    {
+      "idx": 37,
+      "version": "7",
+      "when": 1776230400000,
+      "tag": "0037_booking_guest_room_assignment",
+      "breakpoints": true
+    },
+    {
+      "idx": 38,
+      "version": "7",
+      "when": 1776316800000,
+      "tag": "0038_secondary_offer_discount_rules",
+      "breakpoints": true
+    },
+    {
+      "idx": 39,
+      "version": "7",
+      "when": 1776403200000,
+      "tag": "0039_itinerary_total_cost_allocations",
+      "breakpoints": true
+    },
+    {
+      "idx": 40,
+      "version": "7",
+      "when": 1776489600000,
+      "tag": "0040_public_offer_pool_foundation",
+      "breakpoints": true
+    },
+    {
+      "idx": 41,
+      "version": "7",
+      "when": 1776576000000,
+      "tag": "0041_booking_cancellation_finance_tasks",
+      "breakpoints": true
+    },
+    {
+      "idx": 42,
+      "version": "7",
+      "when": 1776662400000,
+      "tag": "0042_secondary_quota_request_cancellation",
+      "breakpoints": true
+    },
+    {
+      "idx": 43,
+      "version": "7",
+      "when": 1776748800000,
+      "tag": "0043_quota_request_price_adjustment",
+      "breakpoints": true
+    },
+    {
+      "idx": 44,
+      "version": "7",
+      "when": 1776835200000,
+      "tag": "0044_quota_request_item_request_remark",
+      "breakpoints": true
+    },
+    {
+      "idx": 45,
+      "version": "7",
+      "when": 1776921600000,
+      "tag": "0045_quota_request_order_source",
+      "breakpoints": true
+    },
+    {
+      "idx": 46,
+      "version": "7",
+      "when": 1777008000000,
+      "tag": "0046_ai_model_switch",
+      "breakpoints": true
+    },
+    {
+      "idx": 47,
+      "version": "7",
+      "when": 1777094400000,
+      "tag": "0047_normalize_dealer_organization_codes",
+      "breakpoints": true
+    },
+    {
+      "idx": 48,
+      "version": "7",
+      "when": 1777180800000,
+      "tag": "0048_ai_user_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1777267200000,
+      "tag": "0049_ai_model_registry",
+      "breakpoints": true
+    },
+    {
+      "idx": 50,
+      "version": "7",
+      "when": 1777353600000,
+      "tag": "0050_ai_tools_and_logs",
+      "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "7",
+      "when": 1777440000000,
+      "tag": "0051_ai_usage_policy",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1777526400000,
+      "tag": "0052_quota_request_confirmation_document",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "7",
+      "when": 1777612800000,
+      "tag": "0053_confirmation_template_management",
+      "breakpoints": true
+    }
+  ]
+}

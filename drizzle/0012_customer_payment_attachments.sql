@@ -1,0 +1,2 @@
+ALTER TABLE customer_payment
+  ADD COLUMN IF NOT EXISTS attachments TEXT[] DEFAULT ARRAY[]::TEXT[] NOT NULL;
